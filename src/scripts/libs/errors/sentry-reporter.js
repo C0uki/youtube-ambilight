@@ -19,6 +19,9 @@ import {
 import SettingsConfig from '../settings-config';
 import { storage } from '../storage';
 
+// TODO: Set the DSN of your own Sentry project before publishing. Crash reports are not sent while it is empty.
+const sentryDsn = '';
+
 let settings;
 export const parseSettingsToSentry = (newSettings) => {
   settings = newSettings;
@@ -63,8 +66,8 @@ function initClientAndScope() {
   }
 
   const client = new BrowserClient({
-    enabled: true,
-    dsn: 'https://a3d06857fc2d401690381d0878ce3bc3@o288593.ingest.us.sentry.io/1524536',
+    enabled: !!sentryDsn,
+    dsn: sentryDsn || undefined,
     transport: makeFetchTransport,
     stackParser: defaultStackParser,
     integrations: [

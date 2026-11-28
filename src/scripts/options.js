@@ -7,7 +7,14 @@ import { t, translateDocument } from './libs/i18n';
 
 translateDocument();
 
-document.querySelector('#feedbackFormLink').href = getFeedbackFormLink();
+const feedbackFormLink = getFeedbackFormLink();
+if (feedbackFormLink) {
+  document.querySelector('#feedbackFormLink').href = feedbackFormLink;
+} else {
+  for (const elem of document.querySelectorAll('.feedback-form-option')) {
+    elem.remove();
+  }
+}
 document.querySelector('#privacyPolicyLink').href = getPrivacyPolicyLink();
 
 let crashOptions;

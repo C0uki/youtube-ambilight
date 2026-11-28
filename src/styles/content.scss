@@ -2049,23 +2049,6 @@ html[data-ambientlight-enabled] {
     }
   }
 
-  .ytpa-donate-link {
-    &:not(:hover) {
-      filter: grayscale(1) brightness(0.75) contrast(2.5);
-    }
-
-    &__image {
-      margin-top: -4px;
-      margin-bottom: -6px;
-
-      .ytp-big-mode & {
-        margin-top: -8px;
-        margin-bottom: -8px;
-        height: 33px;
-      }
-    }
-  }
-
   .ytpa-section {
     display: flex;
     width: 100%;

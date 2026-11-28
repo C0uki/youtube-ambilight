@@ -1,73 +1,41 @@
-[![Google Chrome Web rating](https://img.shields.io/chrome-web-store/rating/paponcgjfojgemddooebbgniglhkajkj?logo=googlechrome&color=brightgreen)](https://chrome.google.com/webstore/detail/youtube-ambilight/paponcgjfojgemddooebbgniglhkajkj) [![Google Chrome users](https://img.shields.io/chrome-web-store/users/paponcgjfojgemddooebbgniglhkajkj?logo=googlechrome&color=blue)](https://chrome.google.com/webstore/detail/youtube-ambilight/paponcgjfojgemddooebbgniglhkajkj) &nbsp; [![Microsoft Edge rating](https://img.shields.io/badge/dynamic/json?label=rating&suffix=/5&query=%24.averageRating&url=https%3A%2F%2Fmicrosoftedge.microsoft.com%2Faddons%2Fgetproductdetailsbycrxid%2Fcmggdjjjfembmemhleknmfpakmgggjcf&logo=embarcadero&color=brightgreen)](https://microsoftedge.microsoft.com/addons/detail/cmggdjjjfembmemhleknmfpakmgggjcf) [![Microsoft Edge users](https://img.shields.io/badge/dynamic/json?label=users&query=%24.activeInstallCount&url=https%3A%2F%2Fmicrosoftedge.microsoft.com%2Faddons%2Fgetproductdetailsbycrxid%2Fcmggdjjjfembmemhleknmfpakmgggjcf&logo=embarcadero&color=blue)](https://microsoftedge.microsoft.com/addons/detail/cmggdjjjfembmemhleknmfpakmgggjcf) &nbsp; [![Firefox rating](https://img.shields.io/amo/rating/ambient-light-for-youtube?logo=firefoxbrowser)](https://addons.mozilla.org/en-US/firefox/addon/ambient-light-for-youtube/) [![Firefox users](https://img.shields.io/amo/users/ambient-light-for-youtube?logo=firefoxbrowser&color=blue)](https://addons.mozilla.org/en-US/firefox/addon/ambient-light-for-youtube/) &nbsp; [![Opera rating](https://img.shields.io/badge/rating-4.4/5-brightgreen?logo=opera)](https://addons.opera.com/nl/extensions/details/youtube-ambilight/) [![Opera users](https://img.shields.io/badge/downloads-20k-blue?logo=opera)](https://addons.opera.com/nl/extensions/details/youtube-ambilight/)
+# モアーカラー for YouTube
 
-<a href="https://ko-fi.com/G2G59EK8L" rel="noopener">
-  <img align="right" src="https://github.com/WesselKroos/youtube-ambilight/blob/master/src/images/donate.svg?raw=true" title="Support me via a donation">
-</a>
+YouTube の動画の周りに、映像の色に合わせたアンビエントライトを表示する Chrome 拡張機能です。
 
-[![Ambient light for YouTube™](https://github.com/WesselKroos/youtube-ambilight/blob/master/assets/heading.png?raw=true)](https://github.com/WesselKroos/youtube-ambilight#readme)
+この拡張機能は、Wessel Kroos さんの [Ambient light for YouTube™](https://github.com/WesselKroos/youtube-ambilight) を元にした**非公式の改変版**です。元の拡張機能に日本語表示を加え、名前、アイコン、問い合わせ先などを独自のものに変えています。元の拡張機能の作者とは関係がなく、元の作者にこの拡張機能について問い合わせることはお控えください。
 
-![Preview](https://github.com/WesselKroos/chrome-youtube-ambilight/blob/master/assets/readme/screenshot-1.jpg?raw=true)
+> **English:** More Color for YouTube is an unofficial modified version of [Ambient light for YouTube™](https://github.com/WesselKroos/youtube-ambilight) by Wessel Kroos, with Japanese support. It is not affiliated with the original author. Please report issues about this version to [C0uki/youtube-ambilight](https://github.com/C0uki/youtube-ambilight/issues).
 
+## 動作環境
 
-# Ambient light for YouTube™
-Immerse yourself in YouTube videos with ambient light!
-
-## Installation
-Go to the extensions site of your browser and add the extension:
-
-[![Google Chrome Web Store](https://github.com/WesselKroos/youtube-ambilight/blob/master/assets/browsers/Google%20Chrome.png?raw=true)](https://chrome.google.com/webstore/detail/youtube-ambilight/paponcgjfojgemddooebbgniglhkajkj)
-
-[![Microsoft Edge Store](https://github.com/WesselKroos/chrome-youtube-ambilight/blob/master/assets/browsers/Microsoft%20Edge.png?raw=true)](https://microsoftedge.microsoft.com/addons/detail/cmggdjjjfembmemhleknmfpakmgggjcf)
-
-[![Firefox Add-ons](https://github.com/WesselKroos/chrome-youtube-ambilight/blob/master/assets/browsers/Firefox.png?raw=true)](https://addons.mozilla.org/en-US/firefox/addon/ambient-light-for-youtube/)
-
-[![Opera addons](https://github.com/WesselKroos/youtube-ambilight/blob/master/assets/browsers/Opera.png?raw=true)](https://addons.opera.com/nl/extensions/details/youtube-ambilight/)
-
-
-## Minimum requirements
-
-### Performance
-A video card with a score of at least 1000 points in the PassMark Video Card Benchmark is recommended.
-Check your video card's score here:
+### パフォーマンス
+PassMark Video Card Benchmark で 1000 点以上のグラフィックカードをおすすめします。お使いのグラフィックカードの点数は、次のページで確認できます。
 
 https://www.videocardbenchmark.net/gpu_list.php
 
-With a score lower than 1000 the extension will still work but it is likely that the YouTube video page will be slow and/or stuttering.
-> To troubleshoot performance problems or maximize the performance you can follow the checks and steps in the [Troubleshoot guide](https://github.com/WesselKroos/youtube-ambilight/blob/master/TROUBLESHOOT.md)
+1000 点未満でも動きますが、YouTube の動画ページが重くなったり、カクついたりすることがあります。
+> パフォーマンスの問題を解決するには、[トラブルシューティングガイド](/TROUBLESHOOT.md)（英語）の手順を試してください。
 
+### ブラウザのバージョン
+Chrome 121 以降に対応しています。
 
-### Browser versions
-| Browser  | Version | Reason |
-| -------- | ------- | ------ |
-| Chromium | 80      | [Optional chaining operator (?.)](https://caniuse.com/mdn-javascript_operators_optional_chaining) |
-| Firefox  | 74      | [Optional chaining operator (?.)](https://caniuse.com/mdn-javascript_operators_optional_chaining) |
+## プライバシー
+[プライバシーポリシー](/PRIVACY-POLICY.md)をご覧ください。
 
+## 不具合の報告と要望
+不具合の報告、機能の要望、質問は [Issues](https://github.com/C0uki/youtube-ambilight/issues) で受け付けています。
 
-## Privacy & Security
-Read the [privacy policy](/PRIVACY-POLICY.md)
+## 開発
+1. [Node.js（LTS）](https://nodejs.org/ja/download/)をインストールします。
+2. ターミナルで `npm install` を実行します。
+3. ターミナルで `npm run build` を実行します。拡張機能のファイル一式が `/dist` フォルダに出力されます。
+4. Chrome に拡張機能を読み込みます。
+    1. Chrome で [chrome://extensions/](chrome://extensions/) を開きます。
+    2. 「デベロッパー モード」をオンにします。
+    3. 「パッケージ化されていない拡張機能を読み込む」を押し、`/dist` フォルダを選びます。
+5. `/src` フォルダのファイルを変更したら、次の手順で反映します。
+    1. ターミナルで `npm run build` を実行します。
+    2. [chrome://extensions/](chrome://extensions/) で、拡張機能のカードにある更新ボタンを押します。
 
-
-## Report, request or contribute
-Feel free to 
-- contribute to the project at [/youtube-ambilight](https://github.com/WesselKroos/youtube-ambilight)
-- report bugs at [/youtube-ambilight/issues](https://github.com/WesselKroos/youtube-ambilight/issues)
-- request a feature at [/youtube-ambilight/issues](https://github.com/WesselKroos/youtube-ambilight/issues)
-- or ask a question at [/youtube-ambilight/issues](https://github.com/WesselKroos/youtube-ambilight/issues)
-
-
-## Support me
-[![Support me via a donation](https://github.com/WesselKroos/youtube-ambilight/blob/master/src/images/donate.svg?raw=true)](https://ko-fi.com/G2G59EK8L)
-
-
-## Development
-1. Install [Node (LTS)](https://nodejs.org/en/download/)
-2. In the terminal/commandline enter `npm install`.
-3. In the terminal/commandline enter `npm run build`. A `/dist` folder will be generated which contains all the generated files of the extension.
-4. Add the extension to Chrome:
-    1. In Chrome go to the url [chrome://extensions/](chrome://extensions/).
-    2. Turn on the `Developer mode` toggle.
-    3. Click `Load unpacked` and select the `/dist` folder.
-    4. `Ambient light for YouTube™` has been added to the list of extensions.
-5. After you've modified a file in the `/src` folder follow these steps:
-    1. In the terminal/commandline enter `npm run build`
-    2. In Chrome go to the url [chrome://extensions/](chrome://extensions/) and click the refresh/update button in the card of the extension.
+## ライセンス
+[MIT License](/LICENSE) です。元の拡張機能の著作権表示も含みます。
