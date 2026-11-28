@@ -4,20 +4,14 @@
   "description": "__MSG_extDescription__",
   "default_locale": "en",
   "version": "0.0.0",
-  "homepage_url": "https://github.com/WesselKroos/youtube-ambilight",
-  "author": "Wessel Kroos",
+  "homepage_url": "https://github.com/C0uki/youtube-ambilight",
+  "author": "C0uki",
   "icons": {
     "16": "images/icon-16.png",
     "32": "images/icon-32.png",
     "128": "images/icon-128.png"
   },
   "minimum_chrome_version": "121",
-  "browser_specific_settings": {
-    "gecko": {
-      "strict_min_version": "121.0",
-      "id": "{60493d8c-aec8-448e-a247-5d2cfa047d69}"
-    }
-  },
   "action": {
     "default_icon": {
       "16": "images/icon-16.png",
@@ -78,8 +72,7 @@
         "scripts/injected.js",
         "images/noise-1.png",
         "images/noise-2.png",
-        "images/noise-3.png",
-        "images/donate.svg"
+        "images/noise-3.png"
       ],
       "matches": [
         "https://www.youtube.com/*"

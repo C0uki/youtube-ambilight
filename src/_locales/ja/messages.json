@@ -1,12 +1,12 @@
 {
   "extName": {
-    "message": "Ambient light for YouTube™"
+    "message": "モアーカラー for YouTube"
   },
   "extDescription": {
-    "message": "アンビエントライトで、YouTube™の動画に入り込むように楽しめます。"
+    "message": "YouTubeの動画の周りにアンビエントライトを表示します。Ambient light for YouTube™ の非公式の改変版です。"
   },
   "options_title": {
-    "message": "Ambient light for YouTube™ の設定"
+    "message": "モアーカラー for YouTube の設定"
   },
   "options_settings_location": {
     "message": "設定は動画プレーヤーから開けます。"
@@ -18,7 +18,7 @@
     "message": "ブラウザでページを再読み込みしてください。"
   },
   "options_no_settings_button_report": {
-    "message": "再読み込みしても設定ボタンが表示されない場合は、ブラウザのコンソール（F12キーで開きます）でエラーや警告を探し、次のどちらかの方法で報告してください。"
+    "message": "再読み込みしても設定ボタンが表示されない場合は、ブラウザのコンソール（F12キーで開きます）でエラーや警告を探して、次のリンクから報告してください。"
   },
   "options_no_settings_button_create_issue": {
     "message": "Issueを作成する"
@@ -40,9 +40,6 @@
   },
   "options_performance_after_link": {
     "message": "の手順に沿って解決してください。"
-  },
-  "options_support_heading": {
-    "message": "開発者を支援する"
   },
   "options_import_export_heading": {
     "message": "設定のインポート／エクスポート"
@@ -69,7 +66,7 @@
     "message": "クラッシュレポートとプライバシー"
   },
   "options_crash_reports_description": {
-    "message": "クラッシュレポートには匿名のデータだけが含まれ、30日後に削除されます。ただし、匿名のデータもあなたのデータです。そのため、レポートに含める内容を下の設定で選べるようにしています。"
+    "message": "クラッシュレポートには匿名のデータだけが含まれ、最大で90日後に削除されます。ただし、匿名のデータもあなたのデータです。そのため、レポートに含める内容を下の設定で選べるようにしています。"
   },
   "options_crash_reports_allowed_heading": {
     "message": "クラッシュレポートに含めてよい内容"
@@ -582,9 +579,6 @@
   },
   "menu_feedback_link": {
     "message": "フィードバックや評価を送る"
-  },
-  "donate_alt": {
-    "message": "寄付で開発者を支援する"
   },
   "menu_hotkey_title": {
     "message": "ここをクリックしてキーを押すと、ショートカットキーを変更できます\n（Escキーを押すと、このショートカットキーを無効にします）"

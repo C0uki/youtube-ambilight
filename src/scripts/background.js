@@ -4,7 +4,8 @@ chrome.runtime.onInstalled.addListener(function (details) {
   if (details.reason !== 'install' && details.reason !== 'update') return;
 
   if (chrome.runtime.setUninstallURL) {
-    chrome.runtime.setUninstallURL(getFeedbackFormLink());
+    const feedbackFormLink = getFeedbackFormLink({ uninstall: true });
+    if (feedbackFormLink) chrome.runtime.setUninstallURL(feedbackFormLink);
   }
 
   if (details.reason === 'install' && getBrowser() === 'Firefox') {

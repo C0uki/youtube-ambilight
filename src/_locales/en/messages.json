@@ -1,12 +1,12 @@
 {
   "extName": {
-    "message": "Ambient light for YouTube™"
+    "message": "More Color for YouTube"
   },
   "extDescription": {
-    "message": "Immerse yourself in YouTube™ videos with ambient light!"
+    "message": "Adds ambient light around YouTube videos. An unofficial modified version of Ambient light for YouTube™."
   },
   "options_title": {
-    "message": "Ambient light for YouTube™ settings"
+    "message": "More Color for YouTube settings"
   },
   "options_settings_location": {
     "message": "The settings are accessible from video player:"
@@ -18,7 +18,7 @@
     "message": "Please refresh the webpage in the browser."
   },
   "options_no_settings_button_report": {
-    "message": "If after the refresh the settings button is still not shown you can open your browser's console (Press F12) to search for any errors or warnings and report those by:"
+    "message": "If after the refresh the settings button is still not shown you can open your browser's console (Press F12) to search for any errors or warnings and report them:"
   },
   "options_no_settings_button_create_issue": {
     "message": "creating an issue"
@@ -40,9 +40,6 @@
   },
   "options_performance_after_link": {
     "message": " to resolve performance issues"
-  },
-  "options_support_heading": {
-    "message": "Support me"
   },
   "options_import_export_heading": {
     "message": "Import / Export settings"
@@ -69,7 +66,7 @@
     "message": "Crash reports & Privacy"
   },
   "options_crash_reports_description": {
-    "message": "A crash report contains only anonymous data and will be deleted after 30 days. However, anonymous data is still your data. That's why you can control what it contains via the settings below."
+    "message": "A crash report contains only anonymous data and will be deleted after at most 90 days. However, anonymous data is still your data. That's why you can control what it contains via the settings below."
   },
   "options_crash_reports_allowed_heading": {
     "message": "A crash report is allowed to contain:"
@@ -582,9 +579,6 @@
   },
   "menu_feedback_link": {
     "message": "Give feedback or a rating"
-  },
-  "donate_alt": {
-    "message": "Support me via a donation"
   },
   "menu_hotkey_title": {
     "message": "Click here and press a key to change the hotkey\n(Or press the escape key to disable this hotkey)"

@@ -19,6 +19,9 @@ import {
 import SettingsConfig from '../settings-config';
 import { storage } from '../storage';
 
+const sentryDsn =
+  'https://b4dde4f4016becbba9de924dcb1831c3@o4512508290400256.ingest.us.sentry.io/4512508302196736';
+
 let settings;
 export const parseSettingsToSentry = (newSettings) => {
   settings = newSettings;
@@ -63,8 +66,8 @@ function initClientAndScope() {
   }
 
   const client = new BrowserClient({
-    enabled: true,
-    dsn: 'https://a3d06857fc2d401690381d0878ce3bc3@o288593.ingest.us.sentry.io/1524536',
+    enabled: !!sentryDsn,
+    dsn: sentryDsn || undefined,
     transport: makeFetchTransport,
     stackParser: defaultStackParser,
     integrations: [

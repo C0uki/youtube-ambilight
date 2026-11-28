@@ -3,8 +3,8 @@ const getOS = () => {
     const list = [
       { match: 'window', name: 'Windows' },
       { match: 'mac', name: 'Mac' },
-      { match: 'cros', name: 'Chrome+OS' },
-      { match: 'ubuntu', name: 'Ubuntu+(Linux)' },
+      { match: 'cros', name: 'Chrome OS' },
+      { match: 'ubuntu', name: 'Ubuntu (Linux)' },
       { match: 'android', name: 'Android' },
       { match: 'ios', name: 'iOS' },
       { match: 'x11', name: 'Linux' },
@@ -58,22 +58,30 @@ export const getVersion = () => {
   }
 };
 
-export const getFeedbackFormLink = (version) => {
-  version = version || getVersion() || '';
-  const os = getOS() || '';
-  const browser = getBrowser() || '';
-  const browserVersion = getBrowserVersion();
-  return `https://docs.google.com/forms/d/e/1FAIpQLSe5lenJCbDFgJKwYuK_7U_s5wN3D78CEP5LYf2lghWwoE9IyA/viewform?usp=pp_url&entry.1590539866=${version}&entry.1676661118=${os}&entry.964326861=${browser}&entry.908541589=${browserVersion}`;
+// The feedback links are hidden while this url is empty
+const feedbackFormUrl =
+  'https://docs.google.com/forms/d/e/1FAIpQLSfYveg2TZCc6hWnymdMT4SLBwIXhTPfSZPJq-QpVgjMLEzuCw/viewform';
+const feedbackFormEntries = {
+  type: 'entry.177795283',
+  version: 'entry.568005210',
+  os: 'entry.297943706',
+  browser: 'entry.88861104',
+  browserVersion: 'entry.1829116107',
+};
+const feedbackFormUninstallType = 'アンインストールの理由';
+
+export const getFeedbackFormLink = ({ uninstall = false } = {}) => {
+  if (!feedbackFormUrl) return '';
+
+  const params = new URLSearchParams({ usp: 'pp_url' });
+  if (uninstall)
+    params.set(feedbackFormEntries.type, feedbackFormUninstallType);
+  params.set(feedbackFormEntries.version, getVersion() || '');
+  params.set(feedbackFormEntries.os, getOS() || '');
+  params.set(feedbackFormEntries.browser, getBrowser() || '');
+  params.set(feedbackFormEntries.browserVersion, getBrowserVersion() || '');
+  return `${feedbackFormUrl}?${params}`;
 };
 
-const privacyPolicyLinks = {
-  Firefox:
-    'https://addons.mozilla.org/firefox/addon/youtube-ambientlight/privacy/',
-};
-export const getPrivacyPolicyLink = () => {
-  const browser = getBrowser();
-  return (
-    privacyPolicyLinks[browser] ||
-    'https://github.com/WesselKroos/youtube-ambilight#privacy--security'
-  );
-};
+export const getPrivacyPolicyLink = () =>
+  'https://github.com/C0uki/youtube-ambilight/blob/develop/PRIVACY-POLICY.md';

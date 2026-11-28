@@ -27,9 +27,7 @@ export const FRAMESYNC_VIDEOFRAMES = 2;
 export const DEBANDING_BLEND_MODE_LCD = 0;
 export const DEBANDING_BLEND_MODE_OLED = 1;
 
-const feedbackFormLink = getFeedbackFormLink(); // document.currentScript?.getAttribute('data-feedback-form-link')
-//  || 'https://docs.google.com/forms/d/e/1FAIpQLSe5lenJCbDFgJKwYuK_7U_s5wN3D78CEP5LYf2lghWwoE9IyA/viewform'
-const baseUrl = chrome.runtime.getURL('') || ''; // document.currentScript?.getAttribute('data-base-url') || ''
+const feedbackFormLink = getFeedbackFormLink();
 const version = getVersion(); // document.currentScript?.getAttribute('data-version') || ''
 
 const getSettingQuerySelector = (name) =>
@@ -373,7 +371,7 @@ export default class Settings {
     const troubleshootLink = document.createElement('a');
     troubleshootLink.className = 'ytpa-feedback-link';
     troubleshootLink.href =
-      'https://github.com/WesselKroos/youtube-ambilight/blob/master/TROUBLESHOOT.md';
+      'https://github.com/C0uki/youtube-ambilight/blob/develop/TROUBLESHOOT.md';
     troubleshootLink.target = '_blank';
     troubleshootLink.rel = 'noopener';
     header1Label.appendChild(troubleshootLink);
@@ -418,32 +416,19 @@ export default class Settings {
     header2Content.className = 'ytp-menuitem-content';
     header2.appendChild(header2Content);
 
-    const feedbackLink = document.createElement('a');
-    feedbackLink.className = 'ytpa-feedback-link';
-    feedbackLink.href = feedbackFormLink;
-    feedbackLink.target = '_blank';
-    feedbackLink.rel = 'noopener';
-    header2Label.appendChild(feedbackLink);
+    if (feedbackFormLink) {
+      const feedbackLink = document.createElement('a');
+      feedbackLink.className = 'ytpa-feedback-link';
+      feedbackLink.href = feedbackFormLink;
+      feedbackLink.target = '_blank';
+      feedbackLink.rel = 'noopener';
+      header2Label.appendChild(feedbackLink);
 
-    const feedbackLinkText = document.createElement('span');
-    feedbackLinkText.className = 'ytpa-feedback-link__text';
-    feedbackLinkText.textContent = t('menu_feedback_link');
-    feedbackLink.appendChild(feedbackLinkText);
-
-    const donateLink = document.createElement('a');
-    donateLink.className = 'ytpa-donate-link';
-    donateLink.href = 'https://ko-fi.com/G2G59EK8L';
-    donateLink.target = '_blank';
-    donateLink.rel = 'noopener';
-    header2Content.appendChild(donateLink);
-
-    const donateLinkImage = document.createElement('img');
-    donateLinkImage.className = 'ytpa-donate-link__image';
-    donateLinkImage.alt = t('donate_alt');
-    donateLinkImage.title = t('donate_alt');
-    donateLinkImage.src = `${baseUrl}images/donate.svg`;
-    donateLinkImage.height = '23';
-    donateLink.appendChild(donateLinkImage);
+      const feedbackLinkText = document.createElement('span');
+      feedbackLinkText.className = 'ytpa-feedback-link__text';
+      feedbackLinkText.textContent = t('menu_feedback_link');
+      feedbackLink.appendChild(feedbackLinkText);
+    }
 
     let sectionContent;
 
