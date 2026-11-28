@@ -19,8 +19,8 @@ import {
 import SettingsConfig from '../settings-config';
 import { storage } from '../storage';
 
-// TODO: Set the DSN of your own Sentry project before publishing. Crash reports are not sent while it is empty.
-const sentryDsn = '';
+const sentryDsn =
+  'https://b4dde4f4016becbba9de924dcb1831c3@o4512508290400256.ingest.us.sentry.io/4512508302196736';
 
 let settings;
 export const parseSettingsToSentry = (newSettings) => {
