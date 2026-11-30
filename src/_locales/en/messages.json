@@ -982,5 +982,11 @@
   },
   "menu_badge_experimental": {
     "message": "Experimental"
+  },
+  "link_troubleshoot": {
+    "message": "https://github.com/C0uki/youtube-ambilight/blob/develop/TROUBLESHOOT.md"
+  },
+  "link_troubleshoot_nvidia_rtx_video": {
+    "message": "https://github.com/C0uki/youtube-ambilight/blob/develop/TROUBLESHOOT.md#nvidia-rtx-video"
   }
 }

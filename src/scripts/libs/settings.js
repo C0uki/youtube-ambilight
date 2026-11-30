@@ -370,8 +370,7 @@ export default class Settings {
 
     const troubleshootLink = document.createElement('a');
     troubleshootLink.className = 'ytpa-feedback-link';
-    troubleshootLink.href =
-      'https://github.com/C0uki/youtube-ambilight/blob/develop/TROUBLESHOOT.md';
+    troubleshootLink.href = t('link_troubleshoot');
     troubleshootLink.target = '_blank';
     troubleshootLink.rel = 'noopener';
     header1Label.appendChild(troubleshootLink);

@@ -14,7 +14,7 @@ PassMark Video Card Benchmark で 1000 点以上のグラフィックカード�
 https://www.videocardbenchmark.net/gpu_list.php
 
 1000 点未満でも動きますが、YouTube の動画ページが重くなったり、カクついたりすることがあります。
-> パフォーマンスの問題を解決するには、[トラブルシューティングガイド](/TROUBLESHOOT.md)（英語）の手順を試してください。
+> パフォーマンスの問題を解決するには、[トラブルシューティングガイド](/TROUBLESHOOT.ja.md)の手順を試してください（[英語版](/TROUBLESHOOT.md)もあります）。
 
 ### ブラウザのバージョン
 Chrome 121 以降に対応しています。
