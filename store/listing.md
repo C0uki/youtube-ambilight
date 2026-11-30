@@ -105,5 +105,5 @@ https://github.com/C0uki/youtube-ambilight/blob/develop/PRIVACY-POLICY.md
 
 ## 用意が必要な画像
 - アイコン（128×128）: パッケージ内の `images/icon-128.png` が使われます
-- スクリーンショット（1280×800 または 640×400）: 1〜5枚
+- スクリーンショット（1280×800 または 640×400）: 1〜5枚。`store/screenshots/` の4枚を、番号の順にアップロードする
 - プロモーション用の小タイル（440×280）: 任意
