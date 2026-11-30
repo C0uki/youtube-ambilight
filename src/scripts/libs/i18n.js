@@ -15,8 +15,8 @@ export const t = (key, substitutions) => {
   return message || key;
 };
 
-// Fills the textContent, title and alt attributes of elements with a
-// data-i18n, data-i18n-title or data-i18n-alt attribute.
+// Fills the textContent, title, alt and href attributes of elements with a
+// data-i18n, data-i18n-title, data-i18n-alt or data-i18n-href attribute.
 export const translateDocument = (root = document) => {
   const language = globalThis.chrome?.i18n?.getUILanguage?.();
   if (language) document.documentElement.lang = language;
@@ -28,5 +28,8 @@ export const translateDocument = (root = document) => {
   }
   for (const elem of root.querySelectorAll('[data-i18n-alt]')) {
     elem.alt = t(elem.getAttribute('data-i18n-alt'));
+  }
+  for (const elem of root.querySelectorAll('[data-i18n-href]')) {
+    elem.href = t(elem.getAttribute('data-i18n-href'));
   }
 };

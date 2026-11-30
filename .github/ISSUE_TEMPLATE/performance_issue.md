@@ -3,12 +3,12 @@ name: Performance issue
 about: Report and get help troubleshooting a performance issue
 title: A short title describing the performance issue
 labels: 'S: Todo, T: Question'
-assignees: WesselKroos
+assignees: ''
 
 ---
 
 **Troubleshooter**
-First try all the checks and steps in the troubleshooter: https://github.com/WesselKroos/youtube-ambilight/blob/master/TROUBLESHOOT.md
+First try all the checks and steps in the troubleshooter: https://github.com/C0uki/youtube-ambilight/blob/develop/TROUBLESHOOT.md (日本語: https://github.com/C0uki/youtube-ambilight/blob/develop/TROUBLESHOOT.ja.md)
 1. Dit it solve your performance problems? yes/no
 2. What steps made it worse/better:
 

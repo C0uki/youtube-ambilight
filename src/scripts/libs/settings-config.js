@@ -390,7 +390,7 @@ const SettingsConfig = [
     description: t('setting_chromiumDirectVideoOverlayWorkaround_description'),
     questionMark: {
       title: t('setting_chromiumDirectVideoOverlayWorkaround_help'),
-      href: 'https://github.com/C0uki/youtube-ambilight/blob/develop/TROUBLESHOOT.md#3-nvidia-rtx-video-super-resolution-vsr--nvidia-rtx-video-hdr-does-not-work',
+      href: t('link_troubleshoot_nvidia_rtx_video'),
     },
     type: 'checkbox',
     default: false,

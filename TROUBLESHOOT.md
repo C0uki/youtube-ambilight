@@ -1,6 +1,4 @@
-<a href="https://ko-fi.com/G2G59EK8L" rel="noopener">
-  <img align="right" src="https://github.com/WesselKroos/youtube-ambilight/blob/master/src/images/donate.svg?raw=true" title="Support me via a donation">
-</a>
+[日本語](/TROUBLESHOOT.ja.md)
 
 # Optimizing or troubleshooting performance problems
 This is a performance guide that helps you get the best performance (and reduced CPU and GPU usage) in your browser.
@@ -209,6 +207,7 @@ Make sure to leave your CPU and GPU configuration in this Chromium bug report so
 
 3. For Chromium browsers: The D3D11on12 graphics backend is more efficiënt. To enable it follow the instructions in [Select the best graphics card backend](#select-the-best-graphics-card-backend)
 
+<a id="nvidia-rtx-video"></a>
 ## 3. NVidia RTX Video Super Resolution (VSR) / NVidia RTX Video HDR does not work
 
    __To enable support for NVidia RTX Video follow these steps:__
@@ -237,4 +236,4 @@ Make sure to leave your CPU and GPU configuration in this Chromium bug report so
 If the above steps did not work you can report bugs or ask for help via these links:
 - Firefox: [Enter a Firefox bug](https://bugzilla.mozilla.org/enter_bug.cgi)
 - Chrome / Edge / Opera / Vivaldi (Chromium browsers): [Report a Chromium bug](https://bugs.chromium.org/p/chromium/issues/wizard)
-- Ambient light for YouTube™: [Request troubleshooting assistance](https://github.com/WesselKroos/youtube-ambilight/issues/new?assignees=WesselKroos&labels=S%3A+Todo%2C+T%3A+Question&template=performance_issue.md)
+- More Color for YouTube: [Request troubleshooting assistance](https://github.com/C0uki/youtube-ambilight/issues/new?template=performance_issue.md)
