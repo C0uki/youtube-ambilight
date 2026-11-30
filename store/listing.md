@@ -84,7 +84,7 @@ YouTube の動画の周りに、映像の色に合わせたアンビエントラ
   ```
 
 ### リモートコード
-「いいえ、リモートコードを使用していません」を選ぶ。スクリプトはすべて拡張機能のパッケージに含まれています。
+「いいえ、リモートコードを使用していません」を選ぶ。スクリプトはすべて拡張機能のパッケージに含まれています。`eval()` や `new Function()` は使っていません。画像の解析に使う Web Worker も、パッケージ内の関数から作っています。
 
 ### データの使用
 収集するデータとして、次の2つにチェックを入れる。
@@ -107,3 +107,21 @@ https://github.com/C0uki/youtube-ambilight/blob/develop/PRIVACY-POLICY.md
 - アイコン（128×128）: パッケージ内の `images/icon-128.png` が使われます
 - スクリーンショット（1280×800 または 640×400）: 1〜5枚。`store/screenshots/` の4枚を、番号の順にアップロードする
 - プロモーション用の小タイル（440×280）: 任意
+
+## テスター用の手順（Test instructions）
+ログインは不要です。審査担当者が英語で読む欄なので、英語で入力します。
+```
+No account or login is needed.
+1. Open any YouTube video, for example https://www.youtube.com/watch?v=aqz-KE-bpKQ
+2. An ambient light that follows the colors of the video appears around the player.
+3. Click the gear button with the "MC" badge at the bottom right of the player to open the settings menu. Changing a setting (for example "Blur" or "Spread") updates the light immediately.
+4. Press the theater mode or fullscreen button of the player to see the light in those views.
+5. Click the extension icon in the toolbar to open the options page, where settings can be exported or imported and crash reports can be configured.
+The extension only runs on https://www.youtube.com.
+```
+
+## 公開前の確認
+- **デベロッパー登録に使う Google アカウント:** 登録したあとで別のアカウントに変えることはできません。拡張機能だけを別のアカウントに移す手続きはあります。普段使いのアカウントとは分けて、開発用のアカウントで登録するのが無難です。
+- **登録料:** 一度だけ5ドルで、更新の費用はありません。支払いには、Google ペイメントのお支払いプロファイルが使われます。氏名や住所が実際と違うと確認で止まることがあるので、先に確かめておきます。
+- **権限:** `storage` だけを使い、ほかのサイトへのアクセス権（`host_permissions`）は求めていません。コンテンツスクリプトは `https://www.youtube.com/*` でだけ動きます。
+- **マニフェスト:** Manifest V3 です。アイコンは 16・32・48・128px を入れています。
